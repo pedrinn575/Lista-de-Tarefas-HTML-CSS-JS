@@ -1,0 +1,83 @@
+body{
+    background-color: #4b9b9b;
+    color: #000000;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #19cfcf;
+}
+
+h1{
+    text-align: center;
+}
+
+input{
+    width: 80%;
+    padding: 8px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+button{
+    padding: 8px 16px;
+    font-size: 16px;
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+li{
+    display: flex;
+    align-items: center;      /* centraliza verticalmente */
+    background-color: #3da1a8;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+li span {
+    flex: 1;                  /* ocupa todo espaço disponível */
+    margin-right: 10px;
+    word-break: break-word;   /* quebra palavras longas */
+}
+
+li input[type="checkbox"] {
+    flex-shrink: 0;           /* não encolhe */
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+}
+
+li button {
+    margin-left: 5px;
+}
+
+li:hover{
+    background-color: #7dcdd3;
+}
+
+.editButton{
+    margin-left: 0px;
+}
+.status {
+    margin-left: 10px;
+    color: #000000;   /* verde */
+    font-weight: bold;
+}
